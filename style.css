@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercies Food - About Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #457b9d;
+            --accent-color: #a8dadc;
+            --light-color: #f1faee;
+            --dark-color: #1d3557;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        main {
+            width: 100%;
+        }
+
+        .container-5 {
+            width: 85%;
+            margin: auto;
+        }
+
+        .container-5 > .boxes1 {
+            margin-left: 1%;
+        }
+
+        .boxes2 {
+            display: flex;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .oldman {
+            width: 40%;
+            margin-right: 3%;
+        }
+
+        .oldman > img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .texts {
+            width: 60%;
+            margin-left: 1%;
+            font-size: 42px;
+            font-weight: bold;
+            color: var(--dark-color);
+            padding-top: 75px;
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+
+        #aboutkfc-container-5 {
+            width: 100%;
+            background-color: var(--light-bg);
+            margin-top: -150px;
+            padding-top: 70px;
+        }
+
+        .about-kfc-header {
+            display: flex;
+            text-transform: uppercase;
+            width: 82%;
+            margin: auto;
+            margin-top: 40px;
+        }
+
+        #about_kfc {
+            font-family: 'Roboto Condensed', sans-serif;
+            margin-bottom: 30px;
+            color: var(--primary-color);
+            font-size: 18px;
+            letter-spacing: 1.5px;
+        }
+
+        #hr_width {
+            width: 20%;
+            margin-top: 10px;
+            margin-left: 35px;
+            height: 3px;
+            background-color: var(--primary-color);
+            border: none;
+        }
+
+        #aboutkfc-container-5 > .we_make {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 28px;
+            width: 82%;
+            margin: auto;
+            font-weight: 500;
+            font-size: 18px;
+            color: var(--text-color);
+            padding-bottom: 50px;
+        }
+
+        #redchicken-container-5 {
+            width: 100%;
+            background-color: var(--light-bg);
+            padding-top: 100px;
+        }
+
+        #reddiv_container-5 {
+            background-color: var(--secondary-color);
+            width: 82%;
+            margin: auto;
+            height: 600px;
+            display: flex;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .red_chickenbox {
+            width: 50%;
+        }
+
+        .hardway {
+            width: 50%;
+            padding: 0 40px;
+        }
+
+        .red_chickenbox > img {
+            margin-top: 143px;
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .hardway_1 {
+            margin-top: 100px;
+        }
+
+        .hardway_1 > p {
+            text-transform: uppercase;
+            color: white;
+            font-family: 'Roboto Condensed', sans-serif;
+            font-size: 14px;
+            letter-spacing: 1.5px;
+        }
+
+        .hardway_1 > h1 {
+            margin-top: 30px;
+            color: white;
+            font-family: 'Roboto Condensed', sans-serif;
+            font-size: 48px;
+            line-height: 1.2;
+        }
+
+        .hardway_1 > h5 {
+            color: white;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 17px;
+            font-weight: normal;
+            margin-top: 30px;
+            line-height: 1.5;
+        }
+
+        .hardway_2 > button {
+            margin-top: 30px;
+            padding: 12px 46px;
+            border-radius: 25px;
+            border: 0px;
+            background-color: var(--primary-color);
+            color: white;
+            font-size: 15px;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .hardway_2 > button:hover {
+            background-color: #c1121f;
+        }
+
+        /*--------------------------------------------- Mission Section ------------------------------------ */
+        #unlock_more_finger {
+            width: 100%;
+            background-color: var(--light-bg);
+            padding: 60px 0;
+        }
+
+        #unlock_wraper {
+            width: 85%;
+            display: flex;
+            margin: auto;
+            flex-wrap: wrap;
+        }
+
+        #unlock_texts {
+            width: 67%;
+            margin-left: 1.5%;
+        }
+
+        #unlock_texts > h1 {
+            margin-top: 60px;
+            font-family: 'Roboto Condensed', sans-serif;
+            color: var(--dark-color);
+            font-size: 42px;
+            line-height: 1.2;
+        }
+
+        #unlock_texts > p {
+            color: var(--text-color);
+            margin-top: 15px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 16px;
+            line-height: 25px;
+        }
+
+        #unlock_texts > button {
+            margin-top: 35px;
+            padding: 12px 46px;
+            border-radius: 25px;
+            border: 0px;
+            background-color: var(--primary-color);
+            color: white;
+            font-size: 15px;
+            font-family: 'Open Sans', sans-serif;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        #unlock_texts > button:hover {
+            background-color: #c1121f;
+        }
+
+        #old_man {
+            width: 27%;
+        }
+
+        #old_man > img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        #mohit_container {
+            width: 100%;
+            background-color: var(--light-bg);
+            padding: 60px 0;
+        }
+
+        #Mohit {
+            width: 82%;
+            height: fit-content;
+            display: flex;
+            margin: auto;
+            background-color: var(--light-bg);
+            flex-wrap: wrap;
+        }
+
+        #oldimg {
+            width: 42%;
+            background-repeat: no-repeat;
+            background-image: url("https://images.unsplash.com/photo-1542821433-6cc3c7f8e76e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=640&q=80");
+            background-size: cover;
+            background-position: center;
+            margin-left: 0;
+            border-radius: 10px;
+            min-height: 400px;
+        }
+
+        #Texthead {
+            width: 58%;
+            height: auto;
+            padding: 40px;
+        }
+
+        #subhead {
+            font-size: 42px;
+            font-weight: 600;
+            font-family: 'Roboto Condensed', sans-serif;
+            color: var(--dark-color);
+            line-height: 1.2;
+        }
+
+        #hrtag {
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        #hrtag > h5 {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--primary-color);
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        #hrtag hr {
+            height: 2px;
+            width: 100px;
+            margin-left: 20px;
+            background-color: var(--primary-color);
+            border: none;
+        }
+
+        #innertext {
+            font-size: 17px;
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-color);
+            margin-top: 20px;
+            line-height: 25px;
+        }
+
+        #mohit_container_5 {
+            width: 100%;
+            background-color: var(--light-bg);
+            padding: 60px 0;
+        }
+
+        #seclast {
+            display: flex;
+            width: 82%;
+            margin: auto;
+            background-color: var(--light-bg);
+            flex-wrap: wrap;
+        }
+
+        #tecst {
+            padding-top: 60px;
+            width: 40%;
+            margin-right: 5%;
+        }
+
+        #tecst > #upperline {
+            margin-left: 0;
+            margin-bottom: 25px;
+            margin-top: 30px;
+            width: 100px;
+            height: 3px;
+            background-color: var(--primary-color);
+            border: none;
+        }
+
+        #buddha2 {
+            padding-top: 60px;
+            padding-bottom: 60px;
+            width: 55%;
+        }
+
+        #buddha2 > img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        #KKK {
+            margin-top: 60px;
+            display: flex;
+            padding-left: 15%;
+            margin-bottom: 20px;
+            font-weight: bold;
+            align-items: center;
+        }
+
+        #KKK > hr {
+            width: 73%;
+            height: 2px;
+            background-color: var(--primary-color);
+            border: none;
+            margin-left: 20px;
+        }
+
+        #finalbox {
+            margin: auto;
+            display: flex;
+            width: 70%;
+            margin-bottom: 60px;
+            gap: 20px;
+        }
+
+        #finalbox > #im1 {
+            width: 47%;
+            margin-right: 0;
+            background-image: url("https://images.unsplash.com/photo-1576866209830-3314ad4f0812?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=640&q=80");
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding-top: 85px;
+            font-weight: bold;
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        #finalbox > #im2 {
+            width: 47%;
+            background-image: url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=640&q=80");
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding-top: 85px;
+            font-weight: bold;
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        #finalbox > #im1 > p, #finalbox > #im2 > p {
+            margin-top: 10%;
+            font-family: 'Roboto Condensed', sans-serif;
+            font-size: 20px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+
+        #Me2 {
+            background-size: cover;
+            width: 100%;
+            margin-top: 60px;
+            padding-top: 110px;
+            background-color: var(--light-bg);
+        }
+
+        #finalimg {
+            background-image: url("https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1680&q=80");
+            background-size: cover;
+            width: 100%;
+            height: 550px;
+            padding-top: 115px;
+            background-position: center;
+        }
+
+        #fasaad {
+            width: 38%;
+            border-radius: 10px;
+            background-color: white;
+            margin-left: 55%;
+            padding: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        #fasaad > img {
+            margin-left: 0;
+            width: 120px;
+            margin-bottom: 20px;
+        }
+
+        #fasaad > h3 {
+            font-family: 'Roboto Condensed', sans-serif;
+            line-height: 35px;
+            font-size: 28px;
+            color: var(--dark-color);
+            margin-bottom: 20px;
+        }
+
+        #fasaad > p {
+            color: var(--text-color);
+            line-height: 1.6;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        #finaltouch {
+            padding-left: 0;
+            padding-top: 20px;
+        }
+
+        #finalhead {
+            padding-left: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .texts, .oldman {
+                width: 100%;
+                margin: 20px 0;
+                text-align: center;
+            }
+            
+            .texts {
+                padding-top: 20px;
+                font-size: 32px;
+            }
+            
+            #reddiv_container-5 {
+                flex-direction: column;
+                height: auto;
+            }
+            
+            .red_chickenbox, .hardway {
+                width: 100%;
+            }
+            
+            .red_chickenbox > img {
+                margin-top: 0;
+            }
+            
+            .hardway {
+                padding: 40px;
+            }
+            
+            #unlock_wraper {
+                flex-direction: column;
+            }
+            
+            #unlock_texts, #old_man {
+                width: 100%;
+                text-align: center;
+            }
+            
+            #Mohit, #seclast {
+                flex-direction: column;
+            }
+            
+            #oldimg, #Texthead, #tecst, #buddha2 {
+                width: 100%;
+                margin: 20px 0;
+            }
+            
+            #finalbox {
+                flex-direction: column;
+            }
+            
+            #finalbox > #im1, #finalbox > #im2 {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+            
+            #fasaad {
+                width: 80%;
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container-5, #reddiv_container-5, #unlock_wraper, 
+            #Mohit, #seclast, #finalbox {
+                width: 95%;
+            }
+            
+            .texts {
+                font-size: 28px;
+            }
+            
+            .hardway_1 > h1 {
+                font-size: 36px;
+            }
+            
+            #unlock_texts > h1 {
+                font-size: 32px;
+            }
+            
+            #subhead {
+                font-size: 32px;
+            }
+            
+            #fasaad {
+                width: 90%;
+                padding: 20px;
+            }
+            
+            #fasaad > h3 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container-5">
+            <div class="boxes1">
+                <!-- Content would go here -->
+            </div>
+            <div class="boxes2">
+                <div class="texts">
+                    NOURISHING COMMUNITIES, ENDING HUNGER
+                </div>
+                <div class="oldman">
+                    <img src="https://images.unsplash.com/photo-1542821433-6cc3c7f8e76e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Community Food Distribution">
+                </div>
+            </div>
+        </div>
+        
+        <div id="aboutkfc-container-5">
+            <div class="about-kfc-header">
+                <div id="about_kfc">
+                    about mercies food
+                </div>
+                <div id="hr_width"></div>
+            </div>
+            <div class="we_make">
+                <p>We provide food assistance and nourishment to those in need—it's at the heart of everything we do. Since our founding, we've been committed to ending hunger and building healthier communities through our network of food programs.</p>
+            </div>
+        </div>
+        
+        <!-- Additional sections would continue here -->
+        
+    </main>
+</body>
+</html>

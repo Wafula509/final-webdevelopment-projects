@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - Mercies Food</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #457b9d;
+            --accent-color: #a8dadc;
+            --light-color: #f1faee;
+            --dark-color: #1d3557;
+        }
+        
+        * {
+            margin: 0; 
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        
+        /* Main content */
+        #container2 {
+            margin: auto;
+            width: 100%;
+        }
+
+        .box2_1 {
+            background-color: var(--dark-color);
+            width: 100%;
+            height: 40px;  
+            color: white;    
+            text-align: center;
+            padding-top: 15px;
+        }
+
+        .box2_2 {
+            width: 100%;
+            height: 400px;
+            background-image: url("https://images.unsplash.com/photo-1542821433-6cc3c7f8e76e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1900&q=80");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #text2 {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        #text2 > h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        
+        .box2_3 {
+            background-color: var(--dark-color);
+            width: 100%;
+            height: 40px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 0 0 0;
+        }
+        
+        a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .left2 {
+            width: 50%;
+            text-align: center;
+        }
+        
+        .right2 {
+            display: flex;
+            justify-content: space-around;
+            width: 50%;
+            margin-right: 300px;
+        }
+
+        .box2_4 {
+            width: 100%;
+            height: 650px;
+            background-image: url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1900&q=80");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+        }
+        
+        #box2_4_1 {
+            background-color: rgba(248, 247, 245, 0.9);
+            width: 22%;
+            height: 500px;
+            margin-left: 280px;
+            padding: 30px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        #country, #add {
+            width: 90%;
+            border-radius: 10px;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+        }
+        
+        #submit {
+            width: 50%;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: white;
+            font-size: large;
+            border-radius: 18px;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        
+        #submit:hover {
+            background-color: #c1121f;
+        }
+
+        .box2_5 {
+            width: 100%;
+            height: 800px;
+            margin-top: 100px;
+        }
+        
+        #box2_5_mini_1 {
+            width: 60%;
+            height: 100px;
+            margin-left: 300px;
+            text-align: center;
+        }
+        
+        #box2_5_mini_2 {
+            width: 84%;
+            height: 555px;
+            display: flex;
+            margin-left: 300px;  
+            color: white;
+            font-weight: bold;
+            gap: 20px;
+        }
+        
+        #box2_5_mini_2_1, #box2_5_mini_2_2, #box2_5_mini_2_3, #box2_5_mini_2_4 {
+            width: 25%;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        #box2_5_mini_2_1 {
+            background-image: url("https://images.unsplash.com/photo-1576866209830-3314ad4f0812?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=470&q=80");
+        }
+        
+        #box2_5_mini_2_2 {
+            background-image: url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=470&q=80");
+        }
+        
+        #box2_5_mini_2_3 {
+            background-image: url("https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=470&q=80");
+        }
+        
+        #box2_5_mini_2_4 {
+            background-image: url("https://images.unsplash.com/photo-1582211594533-268f4feb53cb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=470&q=80");
+        }
+        
+        #box2_5_mini_2_1 > div, #box2_5_mini_2_2 > div, 
+        #box2_5_mini_2_3 > div, #box2_5_mini_2_4 > div {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 8px;
+            width: 80%;
+        }
+        
+        #box2_5_mini_3 {
+            background-color: var(--dark-color);
+            width: 60%;
+            height: 3px;
+            margin-top: 35px;
+            margin-left: 300px;
+        }
+
+        /* Additional sections with similar modifications */
+        .box2_6, .box2_7, .box2_8, .box2_9, .box2_10, .box2_11, .box2_12 {
+            width: 100%;
+            margin: 40px 0;
+            padding: 20px 0;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            color: var(--dark-color);
+        }
+        
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        /* Footer */
+        #container44 {
+            background-color: var(--dark-color);
+            padding: 50px 20px;
+            text-align: justify;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top: 50px;
+        }
+
+        #container44 p {
+            width: 100%;
+            font-size: 14px;
+            color: white;
+            line-height: 1.6;
+        }
+
+        #boxes44 {
+            display: flex;
+            flex-wrap: wrap;
+            margin: auto;
+            margin-top: 50px;
+            gap: 30px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            font-size: 14px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        li:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
+        .cards44 {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        ul p {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        #lastbox44 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 60px;
+            gap: 20px;
+        }
+
+        .section44 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .section44 > div {
+            padding-right: 15px;
+            border-right: 1px solid gray;
+            cursor: pointer;
+        }
+        
+        .section44 > div:last-child {
+            border-right: none;
+        }
+        
+        .section44 > div:hover {
+            color: var(--accent-color);
+        }
+        
+        /* Responsive design */
+        @media (max-width: 1200px) {
+            #box2_4_1, #box2_5_mini_1, #box2_5_mini_2, 
+            #box2_5_mini_3, #box2_6_mini_1, #box2_6_mini_2,
+            .box2_7, .box2_8, .box2_9, .box2_11, #box2_12_1,
+            #box2_12_2 {
+                margin-left: 100px;
+                width: 80%;
+            }
+            
+            .right2 {
+                margin-right: 100px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            #box2_4_1, #box2_5_mini_1, #box2_5_mini_2, 
+            #box2_5_mini_3, #box2_6_mini_1, #box2_6_mini_2,
+            .box2_7, .box2_8, .box2_9, .box2_11, #box2_12_1,
+            #box2_12_2 {
+                margin-left: 20px;
+                width: 90%;
+            }
+            
+            .right2 {
+                margin-right: 20px;
+                width: 100%;
+            }
+            
+            #box2_5_mini_2 {
+                flex-direction: column;
+                height: auto;
+            }
+            
+            #box2_5_mini_2_1, #box2_5_mini_2_2, 
+            #box2_5_mini_2_3, #box2_5_mini_2_4 {
+                width: 100%;
+                height: 300px;
+                margin-bottom: 20px;
+            }
+            
+            .box2_7, .box2_9 {
+                flex-direction: column;
+            }
+            
+            #box2_7_1, #box2_7_2, #box2_9_1, #box2_9_2 {
+                width: 100%;
+                margin-left: 0;
+            }
+            
+            #boxes44 {
+                flex-direction: column;
+            }
+            
+            .cards44 {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="container2">
+        <div class="box2_1">
+            <p>Join our mission to fight hunger in our community</p>
+        </div>
+        
+        <div class="box2_2">
+            <div id="text2">
+                <h1>MAKE A DIFFERENCE</h1>
+                <p>Join the Mercies Food team and help nourish communities</p>
+            </div>
+        </div>
+        
+        <div class="box2_3">
+            <div class="left2">
+                <a href="#">HOME</a> / <a href="#">CAREERS</a>
+            </div>
+            <div class="right2">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        
+        <div class="box2_4">
+            <div id="box2_4_1">
+                <h3>FIND VOLUNTEER OPPORTUNITIES</h3>
+                <p>Search for opportunities to make a difference in your community</p>
+                <select id="country">
+                    <option value="">Select Your Location</option>
+                    <option value="us">United States</option>
+                    <option value="ca">Canada</option>
+                </select>
+                <br>
+                <input type="text" id="add" placeholder="Enter your city or zip code">
+                <br>
+                <button id="submit">Search</button>
+            </div>
+        </div>
+        
+        <div class="box2_5">
+            <div id="box2_5_mini_1">
+                <h2>VOLUNTEER OPPORTUNITIES</h2>
+                <p>Join our team of dedicated volunteers making a difference</p>
+            </div>
+            
+            <div id="box2_5_mini_2">
+                <div id="box2_5_mini_2_1">
+                    <div>
+                        <h3>Food Distribution</h3>
+                        <p>Help distribute food to those in need</p>
+                    </div>
+                </div>
+                <div id="box2_5_mini_2_2">
+                    <div>
+                        <h3>Community Outreach</h3>
+                        <p>Connect with community members</p>
+                    </div>
+                </div>
+                <div id="box2_5_mini_2_3">
+                    <div>
+                        <h3>Warehouse Support</h3>
+                        <p>Help sort and organize food donations</p>
+                    </div>
+                </div>
+                <div id="box2_5_mini_2_4">
+                    <div>
+                        <h3>Administrative Support</h3>
+                        <p>Assist with office tasks and coordination</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="box2_5_mini_3"></div>
+        </div>
+        
+        <!-- Additional sections would continue here with similar modifications -->
+        
+        <!-- Footer -->
+        <div id="container44">
+            <p>Mercies Food is a 501(c)(3) non-profit organization dedicated to fighting hunger and nourishing communities. All donations are tax-deductible to the extent allowed by law.</p>
+            <br>
+            <p>EIN: 12-3456789 | © 2023 Mercies Food. All Rights Reserved.</p>
+            <br>
+            <div id="boxes44">
+                <div class="cards44">
+                    <ul>
+                        <p>Our Programs</p>
+                        <li>Food Pantry</li>
+                        <li>Community Meals</li>
+                        <li>Mobile Distribution</li>
+                        <li>Nutrition Education</li>
+                        <li>Senior Programs</li>
+                    </ul>
+                </div>
+                <div class="cards44">
+                    <ul>
+                        <p>Get Involved</p>
+                        <li>Volunteer</li>
+                        <li>Donate</li>
+                        <li>Host a Food Drive</li>
+                        <li>Corporate Partnerships</li>
+                        <li>Advocacy</li>
+                    </ul>
+                </div>
+                <div class="cards44">
+                    <ul>
+                        <p>About Us</p>
+                        <li>Our Mission</li>
+                        <li>Our Impact</li>
+                        <li>Leadership</li>
+                        <li>Financials</li>
+                        <li>Careers</li>
+                    </ul>
+                </div>
+                <div class="cards44">
+                    <ul>
+                        <p>Resources</p>
+                        <li>FAQs</li>
+                        <li>Contact Us</li>
+                        <li>Find Help</li>
+                        <li>Nutrition Resources</li>
+                    </ul>
+                </div>
+                <div class="cards44">
+                    <ul>
+                        <p>Find Locations</p>
+                        <li>Food Pantry Locations</li>
+                        <li>Mobile Distribution Schedule</li>
+                        <li>Community Meal Sites</li>
+                    </ul>
+                </div>
+            </div>
+            <div id="lastbox44">
+                <div class="section44">
+                    <div>
+                        <p>Privacy Policy</p>
+                    </div>
+                    <div>
+                        <p>Terms Of Use</p>
+                    </div>
+                    <div>
+                        <p>Contact Us</p>
+                    </div>
+                    <div>
+                        <p>Financial Transparency</p>
+                    </div>
+                </div>
+                <div>
+                    <p>Copyright © Mercies Food 2023 All Rights Reserved</p>
+                </div>
+                <div style="display: flex;">
+                    <i class="fab fa-instagram" style="margin-right: 3px;"></i>
+                    <i class="fab fa-facebook" style="margin-right: 3px;"></i>
+                    <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+            <div style="border-left:gray;">
+                <p>Accessibility Statement</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

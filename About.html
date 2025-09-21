@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Mercies Food</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --secondary-color: #457b9d;
+            --accent-color: #a8dadc;
+            --light-color: #f1faee;
+            --dark-color: #1d3557;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            width: 100%;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        #mobile_nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 44px;
+            display: none;
+        }
+
+        nav {
+            display: flex;
+            width: 85%;
+            margin: auto;
+            padding-bottom: 25px;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .box1_5 {
+            width: 50%;
+            display: flex;
+            justify-content: space-around;
+            margin-right: 17%;
+        }
+
+        .box22_5 {
+            width: 33%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .img_align {
+            vertical-align: top;
+            height: 35px;
+            margin-top: -4px;
+        }
+
+        .box1_5>a {
+            text-decoration: none;
+            vertical-align: top;
+            padding-top: 15px;
+            margin-top: 0px;
+            font-size: 15px;
+            color: var(--dark-color);
+            font-weight: bold;
+        }
+
+        .box1_5>a:hover {
+            text-decoration: underline;
+            color: var(--primary-color);
+        }
+
+        #btn-class {
+            padding: 12px 42px;
+            border-radius: 25px;
+            border: 0px;
+            background-color: var(--primary-color);
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        #btn-class:hover {
+            background-color: #c1121f;
+        }
+
+        .icon-border {
+            border-right: 1px solid silver;
+            height: 30px;
+            color: var(--dark-color);
+        }
+
+        .nav-bottom {
+            display: flex;
+            background-color: var(--secondary-color);
+            color: white;
+            justify-content: center;
+            height: 44px;
+            cursor: pointer;
+        }
+
+        .nav-bottom:hover {
+            background-color: #355b7d;
+        }
+
+        .nav-bottom>.para {
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        .nav-bottom>.location {
+            width: 20px;
+            margin-top: 9px;
+            color: var(--accent-color);
+        }
+
+        .nav-top {
+            width: 85%;
+            height: 28px;
+            margin: auto;
+            margin-top: -6px;
+            display: none;
+        }
+
+        /* Main Content Styles */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .container-5 {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 40px 0;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .boxes1 {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .boxes1 img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .boxes2 {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .texts h1 {
+            font-size: 2.5rem;
+            color: var(--dark-color);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        
+        .oldman img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        /* About Section */
+        #aboutkfc-container-5 {
+            margin: 60px 0;
+            text-align: center;
+        }
+        
+        .about-kfc-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        #about_kfc h4 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        #hr_width {
+            width: 100px;
+            height: 3px;
+            background-color: var(--primary-color);
+            margin: 10px 0 20px;
+        }
+        
+        .we_make p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: var(--dark-color);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Mission Section */
+        #redchicken-container-5 {
+            background-color: var(--light-color);
+            padding: 40px;
+            border-radius: 10px;
+            margin: 40px 0;
+        }
+        
+        #reddiv_container-5 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .red_chickenbox {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .red_chickenbox img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        
+        .hardway {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .hardway_0 {
+            margin-bottom: 20px;
+        }
+        
+        .hardway_1 p {
+            text-transform: uppercase;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        
+        .hardway_1 h1 {
+            font-size: 2.2rem;
+            color: var(--dark-color);
+            margin: 10px 0;
+        }
+        
+        .hardway_1 h5 {
+            font-size: 1.1rem;
+            color: #666;
+            font-weight: normal;
+            margin: 15px 0;
+        }
+        
+        .hardway_2 button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .hardway_2 button:hover {
+            background-color: #c1121f;
+        }
+        
+        /* History Section */
+        #mohit_container {
+            margin: 60px 0;
+        }
+        
+        #Mohit {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        #oldimg {
+            flex: 1;
+            min-width: 300px;
+            height: 400px;
+            background-image: url('https://images.unsplash.com/photo-1542821433-6cc3c7f8e76e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            border-radius: 10px;
+        }
+        
+        #Texthead {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        #subhead {
+            font-size: 2.5rem;
+            color: var(--dark-color);
+            line-height: 1.2;
+        }
+        
+        #hrtag {
+            margin: 20px 0;
+        }
+        
+        #hrtag h5 {
+            text-transform: uppercase;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        
+        #hrtag hr {
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary-color);
+            border: none;
+            margin: 10px 0;
+        }
+        
+        #innertext {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+        }
+        
+        /* Impact Section */
+        #mohit_container_5 {
+            margin: 60px 0;
+        }
+        
+        #seclast {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        #tecst {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        #upperline {
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary-color);
+            border: none;
+            margin: 0 0 20px;
+        }
+        
+        #buddha2 {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        #buddha2 img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        
+        /* Values Section */
+        #Me2 {
+            margin: 60px 0;
+        }
+        
+        #finalimg {
+            background-color: var(--light-color);
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        #fasaad img {
+            margin-bottom: 20px;
+        }
+        
+        #finalhead {
+            font-size: 2rem;
+            color: var(--dark-color);
+            margin: 20px 0;
+        }
+        
+        #finaltouch {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Programs Section */
+        #KKK {
+            text-align: center;
+            margin: 60px 0;
+        }
+        
+        #KKK p {
+            font-size: 2rem;
+            color: var(--dark-color);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        #KKK hr {
+            width: 100px;
+            height: 3px;
+            background-color: var(--primary-color);
+            border: none;
+            margin: 0 auto;
+        }
+        
+        #finalbox {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin: 40px 0;
+        }
+        
+        #im1, #im2 {
+            flex: 1;
+            min-width: 300px;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        
+        #im1:hover, #im2:hover {
+            transform: translateY(-5px);
+            background-color: #355b7d;
+        }
+        
+        #im1 p, #im2 p {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 0;
+        }
+        
+        /* Sign Up Section */
+        #unlock_more_finger {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 60px 40px;
+            border-radius: 10px;
+            margin: 60px 0;
+        }
+        
+        #unlock_wraper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        #unlock_texts {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        #unlock_texts h1 {
+            font-size: 2.5rem;
+            color: white;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        
+        #unlock_texts p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        
+        #signinbutton {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        #signinbutton:hover {
+            background-color: #c1121f;
+        }
+        
+        #old_man {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        #old_man img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        
+        /* Footer Styles */
+        #container4 {
+            background-color: var(--dark-color);
+            padding: 50px 20px;
+            text-align: justify;
+            color: white;
+        }
+        
+        #container4 p {
+            width: 100%;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        #boxes4 {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 50px;
+            gap: 30px;
+        }
+        
+        .cards4 {
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .cards4 ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .cards4 ul p {
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        
+        .cards4 li {
+            font-size: 14px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+        
+        .cards4 li:hover {
+            text-decoration: underline;
+            color: var(--accent-color);
+        }
+        
+        #lastbox4 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 60px;
+            gap: 20px;
+        }
+        
+        .section4 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .section4 > div {
+            padding-right: 15px;
+            border-right: 1px solid gray;
+        }
+        
+        .section4 > div:last-child {
+            border-right: none;
+        }
+        
+        .fab {
+            margin: 0 10px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        
+        .fab:hover {
+            color: var(--accent-color);
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                padding: 10px 0;
+            }
+            
+            .box1_5, .box22_5 {
+                width: 100%;
+                margin: 10px 0;
+                justify-content: center;
+            }
+            
+            #mobile_nav {
+                display: flex;
+            }
+            
+            .nav-top {
+                display: none;
+            }
+            
+            .texts h1 {
+                font-size: 2rem;
+            }
+            
+            #subhead {
+                font-size: 2rem;
+            }
+            
+            #finalhead {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!------------------------------------------------ navbar------------------------- -->
+    <header>
+        <div id="mobile_nav">
+            <a href=""><i class="fas fa-bars fa-1x"></i></a>
+            <a href="index.html"><img src="https://via.placeholder.com/100x40/1d3557/ffffff?text=Mercies+Food" alt="mercies food"></a>
+            <a href="donate.html"><i class="fas fa-heart fa-1x "></i></a>
+        </div>
+        <div class="nav-top">
+            <img src="images\nav.jpeg" alt="lines">
+        </div>
+        <nav>
+            <div class="box1_5">
+                <a href="index.html"><img class="img_align" src="https://via.placeholder.com/150x50/1d3557/ffffff?text=Mercies+Food" alt="mercies food"></a>
+                <a href="programs.html">Programs</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="about.html">About</a>
+                <a href="locations.html">Find Locations</a>
+            </div>
+            <div class="box22_5">
+                <a href="donate.html" id="btn_property"><button id="btn-class">Donate</button></a>
+               <a href="login.html"><i class="fas fa-user-circle fa-2x icon-border fas_size"></i></a>
+                <a href="contact.html" style="color: black;"><i class="fas fa-envelope fa-2x "></i></a>
+            </div>
+        </nav>
+        <div class="nav-bottom">
+            <div class="location"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="para">Find a Food Distribution Location Near You</div>
+            <a href="locations.html"><i class="fas fa-caret-down"></i></a> 
+        </div>
+    </header>
+    <main>
+        <!----------------------------- Mission Section -------------------------------------->
+        <div class="container-5">
+            <div class="boxes1">
+                <img  src="https://images.unsplash.com/photo-1542821433-6cc3c7f8e76e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Community food distribution">
+            </div>
+            <div class="boxes2">
+                <div  class="texts">
+                    <h1>Nourishing Communities,<br> Ending Hunger<br> Together</h1>
+                </div>
+                <div  class="oldman">
+                    <img src="https://images.unsplash.com/photo-1576866209830-3314ad4f0812?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80"
+                        alt="Volunteers serving food">
+
+                </div>
+            </div>
+        </div>
+        <!----------------------------- about mercies food-------------------------------------->
+        <div id="aboutkfc-container-5">
+            <div class="about-kfc-header">
+                <div id="about_kfc">
+                    <h4>about mercies food</h4>
+                </div>
+                <div id="hr_width">
+                    <hr>
+                </div>
+            </div>
+            <div class="we_make">
+                <p>We provide food assistance and nourishment to those in need—it's at the heart of everything we do. Since our founding, we've been committed to ending hunger and building healthier communities through our network of food programs.</p>
+            </div>
+        </div>
+        <!----------------------------- We make it the meaningful way-------------------------------------->
+        <div id="redchicken-container-5">
+            <div id="reddiv_container-5">
+                <div class="red_chickenbox">
+                    <img src="https://images.unsplash.com/photo-1604322824011-8375a55d7d12?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Fresh produce">
+                </div>
+                <div class="hardway">
+                    <div class="hardway_0">
+                        <img id="white_chicken_box" src="https://via.placeholder.com/150x30/1d3557/ffffff?text=Mercies+Food" alt="mercies food">
+                    </div>
+                    <div class="hardway_1">
+                        <p>our mission</p>
+                        <h1>We Serve with<br> Compassion</h1>
+                        <h5>See what goes into our commitment to fighting hunger and nourishing communities.</h5>
+                    </div>
+                    <div class="hardway_2">
+                        <button>Learn more</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+          <!-------------------------- History Section --------------------------------->
+          <div id="mohit_container">
+          <div id="Mohit">
+            <div id="oldimg"></div>
+            <div id="Texthead">
+                <h id="subhead">OUR FOUNDING,<br>OUR JOURNEY,<br>OUR IMPACT</h><br>
+                <div id="hrtag">
+                    <h5>IN THE BEGINING</h5>
+                    <hr>
+                </div>
+                <p id="innertext">It all began with a simple vision: no one should go hungry in our community. In 1985, a group of dedicated volunteers started serving meals to those in need from a small community center. Over the years, we've grown to become a comprehensive food assistance organization, but our core values remain the same. Today, Mercies Food operates multiple programs across the region, serving thousands of individuals and families each year. Our network includes food pantries, community meals, mobile distributions, and nutrition education programs.</p>
+            </div>
+        </div>
+    </div>
+        <!-- ------------------------------------Values Section---------------------- -->
+        <div id="mohit_container_5">
+            <div id="seclast">
+                <div id="tecst">
+                    <hr id="upperline">
+                    <p id="innertext">Times change but compassion doesn't. And just like our founders, we believe that everyone deserves access to nutritious food. It's what drives every meal we serve, every grocery box we distribute, and every community we support. It's also why, after more than 35 years, we continue to expand our reach and deepen our impact in the fight against hunger.</p>
+                </div>
+                <div id="buddha2">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Community gathering">
+
+                </div>
+            </div>
+        </div>
+        
+        <!-- -------------------------------------Impact Section------------------------- -->
+        <div id="Me2">
+            <div id="finalimg">
+                <div id="fasaad">
+                    <img src="https://via.placeholder.com/150x30/1d3557/ffffff?text=Mercies+Food" alt="mercies food">
+                    <h3 id="finalhead">WHAT MADE US START IS STILL <br> WHAT DRIVES US FORWARD</h3>
+                    <p id="finaltouch">Mercies Food, based in communities across the region, is one of the leading organizations in the fight against hunger. We're at food pantries, community kitchens, and mobile distribution sites across our service area. And you know what? There's still a volunteer in every location, compassionately preparing and distributing nutritious food to those in need. Our commitment to dignity, respect, and community partnership remains unchanged.</p>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- -------------------Programs small heading---------------- -->
+        
+        <div id="KKK"><p>OUR PROGRAMS</p>
+               <hr>
+               </div>
+           <div id="finalbox">
+               <div id="im1"><p>HOW WE SERVE COMMUNITIES</p></div>
+               <div id="im2"><p>ORGANIZATIONAL RESPONSIBILITY</p></div>
+           </div>
+           </div>
+        </div>
+        <!--------------------------------------Join our mission---------------------------------->
+        <div id="unlock_more_finger">
+            <div id="unlock_wraper">
+                <div id="unlock_texts">
+                    <h1>Join Our Mission to<br> End Hunger in<br> Our Community</h1>
+                    <p>Create an account to get updates on volunteer opportunities, events, and how you can help.</p>
+                    <button id="signinbutton" onclick="gotosignin()">Get Involved</button>
+                </div>
+                <div id="old_man">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Volunteers">
+                </div>
+            </div>      
+        </div>
+    </main>
+    <!-----------------------------------------------footer--------------------------------------->
+    <div id="container4">
+        <p>Mercies Food is a 501(c)(3) non-profit organization dedicated to fighting hunger and nourishing communities. All donations are tax-deductible to the extent allowed by law.</p>
+        <br>
+        <p>EIN: 12-3456789 | © 2023 Mercies Food. All Rights Reserved.</p>
+        <br>
+        <div id="boxes4">
+            <div class="cards4">
+                <img src="https://via.placeholder.com/200x80/1d3557/ffffff?text=Mercies+Food" alt="Mercies Food Logo">
+            </div>
+            <div class="cards4">
+                <ul>
+                    <p>Our Programs</p>
+                    <li>Food Pantry</li>
+                    <li>Community Meals</li>
+                    <li>Mobile Distribution</li>
+                    <li>Nutrition Education</li>
+                    <li>Senior Programs</li>
+                </ul>
+            </div>
+            <div class="cards4">
+                <ul>
+                    <p>Get Involved</p>
+                    <li>Volunteer</li>
+                    <li>Donate</li>
+                    <li>Host a Food Drive</li>
+                    <li>Corporate Partnerships</li>
+                    <li>Advocacy</li>
+                </ul>
+            </div>
+            <div class="cards4">
+                <ul>
+                    <p>About Us</p>
+                    <li>Our Mission</li>
+                    <li>Our Impact</li>
+                    <li>Leadership</li>
+                    <li>Financials</li>
+                    <li>Careers</li>
+                </ul>
+            </div>
+            <div class="cards4">
+                <ul>
+                    <p>Resources</p>
+                    <li>FAQs</li>
+                    <li>Contact Us</li>
+                    <li>Find Help</li>
+                    <li>Nutrition Resources</li>
+                </ul>
+            </div>
+            <div class="cards4">
+                <ul>
+                    <p>Find Locations</p>
+                    <li>Food Pantry Locations</li>
+                    <li>Mobile Distribution Schedule</li>
+                    <li>Community Meal Sites</li>
+                </ul>
+            </div>
+        </div>
+        <div id="lastbox4">
+            <div class="section4">
+                <div>
+                    <p>Privacy Policy</p>
+                </div>
+                <div>
+                    <p>Terms Of Use</p>
+                </div>
+                <div>
+                    <p>Contact Us</p>
+                </div>
+                <div>
+                    <p>Financial Transparency</p>
+                </div>
+            </div>
+            <div>
+                <p>Copyright © Mercies Food 2023 All Rights Reserved</p>
+            </div>
+            <div style="display: flex;">
+                <i class="fab fa-instagram" style="margin-right: 3px;"></i>
+                <i class="fab fa-facebook"style="margin-right: 3px;"></i>
+                <i class="fab fa-twitter"></i>
+            </div>
+        </div>
+        <div style="border-left:gray;">
+            <p>Accessibility Statement</p>
+        </div>
+    </div>
+</body>
+
+</html>
+<script>
+    document.querySelector("#signinbutton").addEventListener("click", gotosignin);
+    function gotosignin(){
+        window.location.href="signin.html"
+    }
+</script>
